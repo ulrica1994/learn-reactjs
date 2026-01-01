@@ -1,0 +1,15 @@
+.amazon-container {
+    padding: 10px;
+    color: #FF9900;
+    font-family: Verdana,sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+.amazon-title {
+    font-size: 3rem;
+    font-weight: bold;
+}
+.amazon-paragraph {
+    font-size: 1.2rem;
+
+}

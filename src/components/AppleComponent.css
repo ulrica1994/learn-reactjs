@@ -1,0 +1,10 @@
+.apple-container {
+    color: #a2aaad;
+    font-family: 'San Francisco', Arial,  sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+.apple-paragraph {
+    font-size: 20px;
+    color: #333
+}
